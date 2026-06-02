@@ -1,0 +1,22 @@
+
+# Build files
+*.exe
+*.o
+*.obj
+*.out
+
+# Node modules
+node_modules/
+
+# Python virtual environment
+venv/
+
+# IDE
+.vscode/
+
+# Zip files
+*.zip
+
+# Claude
+.claude/
+
